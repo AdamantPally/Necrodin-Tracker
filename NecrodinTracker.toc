@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: Necrodin Tracker
+## Notes: Tracks Divine Strike, Auto-Attacks, and Summoned Ghosts for Paladins.
+## SavedVariablesPerCharacter: NT_Settings
+NecrodinTracker.lua
